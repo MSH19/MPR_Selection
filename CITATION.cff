@@ -1,10 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the accompanying preprint."
+message: "If you use this software in your research, please cite the accompanying published article."
+title: "OLSR Multipoint Relay (MPR) Selection – MATLAB Reference Implementation"
+type: software
 authors:
   - family-names: Saleh
     given-names: Mahdi
-title: "A Reference Implementation of a Greedy Coverage-Based Relay Selection Algorithm"
+    orcid: "https://orcid.org/0000-0002-6690-5510"
+repository-code: "https://github.com/MSH19/MPR_Selection"
+license: MIT
 version: 1.0.0
-date-released: 2026-02-09
-doi: 10.22541/au.177067604.44448031/v1
-url: https://www.authorea.com/users/814216/articles/1386892-a-reference-implementation-of-a-greedy-coverage-based-relay-selection-algorithm
+date-released: "2026-02-09"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Saleh
+      given-names: Mahdi
+      orcid: "https://orcid.org/0000-0002-6690-5510"
+  title: "A reference implementation of a greedy coverage-based relay selection algorithm"
+  journal: "Engineering Research Express"
+  year: 2026
+  volume: 8
+  issue: 10
+  notes: "Article 105205"
+  doi: "10.1088/2631-8695/ae6b08"
+  url: "https://doi.org/10.1088/2631-8695/ae6b08"
