@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-6690-5510"
 repository-code: "https://github.com/MSH19/MPR_Selection"
 license: MIT
-version: 1.0.0
-date-released: "2026-02-09"
+version: 1.1.0
+date-released: "2026-12-16"
 
 preferred-citation:
   type: article
